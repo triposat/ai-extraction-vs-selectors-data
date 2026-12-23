@@ -18,6 +18,8 @@ AI_RULES = {
 ENDURANCE = re.compile(r"\bTBW\b|terabytes written", re.IGNORECASE)
 BASELINE = Path("baseline.json")  # shares from a first run that you checked yourself
 MAX_RISE = 0.20  # hold the data when a share rises by more than 20 points
+RARELY_EMPTY = 0.02  # a baseline share of 2% or less gets the stricter limit below
+MAX_RISE_RARE = 0.05  # 5 points
 
 
 def scrape(url, **params):
@@ -69,7 +71,12 @@ def risen_shares(results):
     if not BASELINE.exists():
         BASELINE.write_text(json.dumps(shares))
     before = json.loads(BASELINE.read_text())
-    return [name for name in shares if shares[name] - before[name] > MAX_RISE]
+    risen = []
+    for name, share in shares.items():
+        limit = MAX_RISE_RARE if before[name] <= RARELY_EMPTY else MAX_RISE
+        if round(share - before[name], 4) > limit:
+            risen.append(name)
+    return risen
 
 
 if __name__ == "__main__":
