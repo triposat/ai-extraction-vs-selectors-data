@@ -1,7 +1,99 @@
 {
- "bbc": 27.4,
- "ikea": 19.1,
- "newegg": 25.0,
- "rightmove": 49.1,
- "greenhouse": 48.6
+ "ikea": {
+  "rules_written": "2025-08-15",
+  "weeks_followed": 70.6,
+  "repairs": [
+   {
+    "last_good_copy": "2025-10-28",
+    "first_bad_copy": "2025-12-03",
+    "fields": [
+     "article_number",
+     "price",
+     "rating",
+     "review_count"
+    ],
+    "change": "redesign renamed most classes"
+   },
+   {
+    "last_good_copy": "2026-03-08",
+    "first_bad_copy": "2026-04-06",
+    "fields": [
+     "rating"
+    ],
+    "change": "rating markup changed"
+   },
+   {
+    "last_good_copy": "2026-07-31",
+    "first_bad_copy": "2026-08-19",
+    "fields": [
+     "article_number"
+    ],
+    "change": "article number markup changed"
+   },
+   {
+    "last_good_copy": "2026-09-08",
+    "first_bad_copy": "2026-09-14",
+    "fields": [
+     "rating",
+     "review_count"
+    ],
+    "change": "class on the rating container changed"
+   }
+  ]
+ },
+ "newegg": {
+  "rules_written": "2025-10-15",
+  "weeks_followed": 61.9,
+  "repairs": [
+   {
+    "last_good_copy": "2026-07-15",
+    "first_bad_copy": "2026-08-10",
+    "fields": [
+     "price"
+    ],
+    "change": "price-current became price-current_2026"
+   },
+   {
+    "last_good_copy": "2026-10-10",
+    "first_bad_copy": "2026-11-08",
+    "fields": [
+     "price"
+    ],
+    "change": "product-price became product-price--x"
+   }
+  ]
+ },
+ "bbc": {
+  "rules_written": "2025-08-04",
+  "weeks_followed": 72.1,
+  "repairs": [
+   {
+    "last_good_copy": "2025-10-24",
+    "first_bad_copy": "2025-12-20",
+    "fields": [
+     "authors"
+    ],
+    "change": "data-testid byline-new-contributors became byline-contributors"
+   }
+  ]
+ },
+ "rightmove": {
+  "rules_written": "2025-06-21",
+  "weeks_followed": 78.4,
+  "repairs": []
+ },
+ "greenhouse": {
+  "rules_written": "2025-12-13",
+  "weeks_followed": 53.4,
+  "repairs": []
+ },
+ "all": {
+  "weeks_followed": 336.4,
+  "repairs": 7,
+  "weeks_per_repair": 48.1,
+  "range_90_percent": [
+   26,
+   102
+  ]
+ }
 }

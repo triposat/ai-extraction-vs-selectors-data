@@ -11,7 +11,7 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 - gpt-6-luna and gpt-6.2-sol ran at low reasoning effort with the field descriptions in `fields.json`. gpt-6-luna ran twice on each input, and gpt-6.2-sol ran once. The guide uses the first run.
 - gpt-6.2-sol at medium reasoning effort wrote 3 separate rule sets from 1 sample page and 3 from 3 sample pages.
 - For the 41 pages, `ai_extract_rules` used the descriptions in `new_pages_fields.json`. They were rewritten after the first test, before these pages were fetched.
-- Break dates come from Wayback Machine copies over 18 months, with 3 copies per site and date.
+- The repair test used Wayback Machine copies over 18 months, with up to 3 copies per site and date. Claude Sonnet 5.6 wrote rules from 3 archived pages per site, and the rules ran on every later copy. When a field stopped working for good, the model wrote new rules from the next 3 pages. The test ran 3 times, and each run needed the same number of repairs. `breaks.json` shows the first run.
 
 ## Files
 
@@ -22,7 +22,7 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 | `answers.json`, `new_pages_answers.json` | Checked values. A list holds accepted alternatives, or all names for `authors` |
 | `rules/` | The generated selectors |
 | `results/` | Values returned by each method, with token counts for the LLM runs |
-| `breaks.json` | Age in weeks of the markup change found on each site |
+| `breaks.json` | Weeks followed and repairs for each site, with the dates and fields |
 | `trim.py` | The HTML trimming function from the guide |
 | `pipeline/` | The Newegg pipeline, its extract rules, the audit script, and the 20 product URLs |
 
