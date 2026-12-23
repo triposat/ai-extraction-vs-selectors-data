@@ -1,0 +1,5 @@
+{"title": "h1.product-title",
+ "price": ".product-buy-box [class*='price-current']",
+ "read_speed": "//th[contains(., 'Max Sequential Read')]/following-sibling::td",
+ "endurance": "//th[contains(., 'Terabytes Written')]/following-sibling::td",
+ "details": "#product-details"}

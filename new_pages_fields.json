@@ -1,0 +1,112 @@
+{
+ "newegg": {
+  "title": {
+   "description": "product name as shown in the main heading",
+   "type": "string"
+  },
+  "price": {
+   "description": "current price of the main product in US dollars, without shipping",
+   "type": "number"
+  },
+  "list_price": {
+   "description": "struck-through original price of the main product in US dollars; null unless a struck-through price is shown for this product",
+   "type": "number"
+  },
+  "review_count": {
+   "description": "number of ratings of the main product, shown in parentheses next to its rating under the product title; ignore seller ratings and other products; null if none",
+   "type": "number"
+  },
+  "brand": {
+   "description": "manufacturer brand exactly as shown in the specifications",
+   "type": "string"
+  },
+  "item_number": {
+   "description": "Newegg item number of the main product",
+   "type": "string"
+  }
+ },
+ "ikea": {
+  "name": {
+   "description": "product series name, for example BILLY",
+   "type": "string"
+  },
+  "description": {
+   "description": "full text next to the product name in the main heading, copied exactly, including product type, color, and dimensions",
+   "type": "string"
+  },
+  "price": {
+   "description": "current price in US dollars",
+   "type": "number"
+  },
+  "rating": {
+   "description": "average customer rating out of 5, null if there are no reviews",
+   "type": "number"
+  },
+  "review_count": {
+   "description": "number of customer reviews, null if none",
+   "type": "number"
+  },
+  "article_number": {
+   "description": "IKEA article number, digits separated by dots",
+   "type": "string"
+  }
+ },
+ "rightmove": {
+  "address": {
+   "description": "property address in the main heading",
+   "type": "string"
+  },
+  "price": {
+   "description": "asking price in pounds",
+   "type": "number"
+  },
+  "bedrooms": {
+   "description": "number of bedrooms, null if not shown",
+   "type": "number"
+  },
+  "bathrooms": {
+   "description": "number of bathrooms, null if not shown",
+   "type": "number"
+  },
+  "property_type": {
+   "description": "property type, for example Flat",
+   "type": "string"
+  },
+  "tenure": {
+   "description": "tenure, for example Leasehold, null if not shown",
+   "type": "string"
+  },
+  "agent": {
+   "description": "name of the estate agent that markets the property",
+   "type": "string"
+  }
+ },
+ "greenhouse": {
+  "title": {
+   "description": "complete job title copied exactly from the main heading, including any text in parentheses",
+   "type": "string"
+  },
+  "location": {
+   "description": "job location text shown under the title",
+   "type": "string"
+  },
+  "salary_min": {
+   "description": "lowest annual salary amount across all pay ranges on the page, null if none is posted",
+   "type": "number"
+  },
+  "salary_max": {
+   "description": "highest annual salary amount across all pay ranges on the page, null if none is posted",
+   "type": "number"
+  }
+ },
+ "bbc": {
+  "headline": {
+   "description": "article headline",
+   "type": "string"
+  },
+  "authors": {
+   "description": "names of the authors in the byline only, comma-separated, without job titles, locations, or photographers; null if there is no byline",
+   "type": "string"
+  }
+ }
+}

@@ -1,0 +1,87 @@
+import json
+import os
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from scrapingbee import ScrapingBeeClient
+
+client = ScrapingBeeClient(api_key=os.environ["SCRAPINGBEE_API_KEY"])
+CONFIG = "newegg-ssds"  # saved request that holds the extract_rules
+
+# Used only when the spec table has no endurance row but the text mentions the value.
+AI_RULES = {
+    "endurance_tb": {"description": "drive endurance (TBW) as a number of terabytes, null if not stated", "type": "number"}
+}
+
+ENDURANCE = re.compile(r"\bTBW\b|terabytes written", re.IGNORECASE)
+BASELINE = Path("baseline.json")  # shares from a first run that you checked yourself
+MAX_RISE = 0.20  # hold the data when a share rises by more than 20 points
+
+
+def scrape(url, **params):
+    """Send one request through the saved configuration. Return the JSON and the credits charged."""
+    response = client.html_api(url, params={"scraping_config": CONFIG, **params}, retries=3, timeout=150)
+    response.raise_for_status()
+    return response.json(), int(response.headers["Spb-cost"])
+
+
+def number(text):
+    """Return the first number in a text, or None. Spaces go first, because prices arrive as "$ 135 .98"."""
+    match = re.search(r"\d[\d,]*(?:\.\d+)?", re.sub(r"\s", "", str(text or "")))
+    return float(match.group().replace(",", "")) if match else None
+
+
+def extract(url):
+    """Read the page with selectors, and call the AI only for an endurance value written in the text."""
+    page, credits = scrape(url)
+    row = {"title": page["title"], "price": number(page["price"])}
+    row |= {"read_mbps": number(page["read_speed"]), "endurance_tb": number(page["endurance"])}
+    if not row["title"]:
+        return row, credits, "CHECK: no title"
+    if row["endurance_tb"] is not None:
+        return row, credits, "selectors"
+    if not ENDURANCE.search(page["details"] or ""):
+        return row, credits, "selectors, no value"
+    answer, extra = scrape(url, ai_extract_rules=AI_RULES, ai_selector="#product-details")
+    row["endurance_tb"] = number(answer["endurance_tb"])
+    return row, credits + extra, "selectors + AI"
+
+
+def run(url):
+    """Keep one failed page from stopping the others."""
+    try:
+        return extract(url)
+    except Exception as error:
+        return {"url": url, "error": type(error).__name__}, 0, "failed"
+
+
+def risen_shares(results):
+    """Compare empty fields and AI use with the baseline. Return the shares that rose too much."""
+    pages = len(results)
+    shares = {
+        f"empty {field}": sum(row.get(field) in (None, "") for row, _, _ in results) / pages
+        for field in ("title", "price", "read_mbps", "endurance_tb")
+    }
+    shares["sent to AI"] = sum(route == "selectors + AI" for _, _, route in results) / pages
+    print(", ".join(f"{name}: {share:.0%}" for name, share in shares.items()))
+    if not BASELINE.exists():
+        BASELINE.write_text(json.dumps(shares))
+    before = json.loads(BASELINE.read_text())
+    return [name for name in shares if shares[name] - before[name] > MAX_RISE]
+
+
+if __name__ == "__main__":
+    urls = sys.argv[1:]
+    if not urls:
+        sys.exit("Pass at least one product URL")
+    results = []
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        for row, credits, route in pool.map(run, urls):
+            results.append((row, credits, route))
+            print(f"cost={credits} route={route:<19} {json.dumps(row, ensure_ascii=False)}")
+    print(f"total: {sum(credits for _, credits, _ in results)} credits for {len(urls)} pages")
+    risen = risen_shares(results)
+    if risen:
+        sys.exit("HOLD: " + ", ".join(risen))

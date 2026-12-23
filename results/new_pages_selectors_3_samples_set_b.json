@@ -1,0 +1,370 @@
+{
+ "bbc_new00": {
+  "values": {
+   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "authors": "Paul Adams"
+  }
+ },
+ "bbc_new01": {
+  "values": {
+   "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "authors": "Jack Burgess"
+  }
+ },
+ "bbc_new02": {
+  "values": {
+   "headline": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "authors": "Emily Doughty"
+  }
+ },
+ "bbc_new03": {
+  "values": {
+   "headline": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+   "authors": "Ondiro Oganga"
+  }
+ },
+ "bbc_new04": {
+  "values": {
+   "headline": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+   "authors": "Koh Ewe"
+  }
+ },
+ "bbc_new05": {
+  "values": {
+   "headline": "Greenland's PM says plan made in case he was seized by US",
+   "authors": "Vicky Wong"
+  }
+ },
+ "bbc_new06": {
+  "values": {
+   "headline": "Why Canada is asking citizens to keep cash on hand",
+   "authors": "Nadine Yousif"
+  }
+ },
+ "bbc_new07": {
+  "values": {
+   "headline": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+   "authors": "Noor Nanji"
+  }
+ },
+ "greenhouse_new00": {
+  "values": {
+   "title": "Account Executive, Strategic (Seoul, South Korea)",
+   "location": "Seoul, South Korea",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_new01": {
+  "values": {
+   "title": "Account Executive, Mid Market (Seoul, South Korea)",
+   "location": "Seoul, South Korea",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_new02": {
+  "values": {
+   "title": "Account Executive, Mobile Gaming & Apps",
+   "location": "San Francisco Bay Area, Los Angeles",
+   "salary_min": 272000.0,
+   "salary_max": 306000.0
+  }
+ },
+ "greenhouse_new03": {
+  "values": {
+   "title": "Account Executive, Mid-Market (Paris, France)",
+   "location": "Paris, France",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_new04": {
+  "values": {
+   "title": "Account Executive, Enterprise (São Paulo, Brazil)",
+   "location": "São Paulo, Brazil",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_new05": {
+  "values": {
+   "title": "Account Executive, Mid-Market (London, United Kingdom)",
+   "location": "London, England",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_new06": {
+  "values": {
+   "title": "QA Automation Engineer, Oracle ERP",
+   "location": "San Francisco Bay Area or Remote (U.S.)",
+   "salary_min": 156000.0,
+   "salary_max": 175500.0
+  }
+ },
+ "greenhouse_new07": {
+  "values": {
+   "title": "Strategic Finance Analyst",
+   "location": "San Francisco Bay Area",
+   "salary_min": 116000.0,
+   "salary_max": 130500.0
+  }
+ },
+ "greenhouse_new08": {
+  "values": {
+   "title": "Staff Software Engineer, Safety Foundations",
+   "location": "San Francisco Bay Area or Remote (U.S.)",
+   "salary_min": 279000.0,
+   "salary_max": 341000.0
+  }
+ },
+ "greenhouse_new09": {
+  "values": {
+   "title": "Account Executive, Emerging Enterprise",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "salary_min": 125000.0,
+   "salary_max": 125000.0
+  }
+ },
+ "ikea_new00": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase with height extension unit, white, 31 1/2x11x93 1/4 \"",
+   "price": 95.0,
+   "rating": 4.6,
+   "review_count": 231.0,
+   "article_number": "596.386.73"
+  }
+ },
+ "ikea_new01": {
+  "values": {
+   "name": "HEMNES",
+   "description": "Bookcase, gray-green/light brown stained, 35 3/8x77 1/2 \"",
+   "price": 349.0,
+   "rating": 4.1,
+   "review_count": 1403.0,
+   "article_number": "405.961.59"
+  }
+ },
+ "ikea_new02": {
+  "values": {
+   "name": "BILLY / OXBERG",
+   "description": "Bookcase, white/glass, 63x11 3/4x79 1/2 \"",
+   "price": 330.0,
+   "rating": 4.7,
+   "review_count": 195.0,
+   "article_number": "695.815.48"
+  }
+ },
+ "ikea_new03": {
+  "values": {
+   "name": "GERSBY",
+   "description": "Bookcase, white, 23 5/8x70 7/8 \"",
+   "price": 39.99,
+   "rating": 4.5,
+   "review_count": 1515.0,
+   "article_number": "702.611.31"
+  }
+ },
+ "ikea_new04": {
+  "values": {
+   "name": "KURA",
+   "description": "Reversible bed, white/pine, Twin",
+   "price": 229.99,
+   "rating": 4.5,
+   "review_count": 1738.0,
+   "article_number": "802.538.14"
+  }
+ },
+ "newegg_new00": {
+  "values": {
+   "title": "HUADISK HYV1TBX4(GR) 1TB TLC NVMe Internal SSD, M.2 2280 PCI-Express 4.0 x4, Up to 7200 MB/s Read, for PS5, PCs and Laptops",
+   "price": null,
+   "list_price": null,
+   "review_count": 2.0,
+   "brand": "HUADISK",
+   "item_number": "0D9-0118-00011"
+  }
+ },
+ "newegg_new01": {
+  "values": {
+   "title": "Team Group T-FORCE VULCAN Z 1TB 2.5-inch SATA III 3D NAND Internal SSD T253TZ001T0C101",
+   "price": 139.99,
+   "list_price": null,
+   "review_count": 558.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820331833"
+  }
+ },
+ "newegg_new02": {
+  "values": {
+   "title": "WD Blue SN5100 2TB M.2 2280 NVMe SSD, PCIe 4.0 x4, up to 7,100 MB/s read speeds",
+   "price": 276.88,
+   "list_price": 279.0,
+   "review_count": 22.0,
+   "brand": "SanDisk",
+   "item_number": "9SIC0X3KRJ0913"
+  }
+ },
+ "newegg_new03": {
+  "values": {
+   "title": "HUADISK 2TB M.2 2280 PCIe 4.0 x4 NVMe 1.4 3D NAND Internal Solid State Drive, Seq. Read Speeds Up to 5,000MB/s, for PS5, PC and Laptops HYV2TBX4(2280)",
+   "price": null,
+   "list_price": null,
+   "review_count": 1.0,
+   "brand": "HUADISK",
+   "item_number": "0D9-0118-00010"
+  }
+ },
+ "newegg_new04": {
+  "values": {
+   "title": "Crucial P310 M.2 2280 1TB PCI-Express 4.0 x4 NVMe 3D NAND Internal Solid State Drive Speed Up to 7100 MBps (SSD) CT1000P310SSD8",
+   "price": 184.0,
+   "list_price": null,
+   "review_count": 114.0,
+   "brand": "Crucial",
+   "item_number": "9SIC0X3KGE6678"
+  }
+ },
+ "newegg_new05": {
+  "values": {
+   "title": "HUADISK 2TB M.2 2280 PCIe 4.0 x4 NVMe 1.4 3D NAND Internal Solid State Drive, Seq. Read Speeds Up to 7,100MB/s, for PS5, PC and Laptops (HYV2TBX4(GR))",
+   "price": 239.99,
+   "list_price": 259.99,
+   "review_count": 3.0,
+   "brand": "HUADISK",
+   "item_number": "0D9-0118-00006"
+  }
+ },
+ "newegg_new07": {
+  "values": {
+   "title": "Crucial P310 1TB M.2 2280 PCIe 4.0 x4 NVMe Internal SSD with Heatsink, sequential read up to 7,100 MB/s - CT1000P310SSD5-01",
+   "price": 189.75,
+   "list_price": null,
+   "review_count": 114.0,
+   "brand": "Crucial",
+   "item_number": "9SIC0X3KV52252"
+  }
+ },
+ "newegg_new09": {
+  "values": {
+   "title": "Crucial E100 M.2 2280 1TB PCI-Express 4.0 x4 PCIe Internal Solid State Drive (SSD)",
+   "price": 154.56,
+   "list_price": null,
+   "review_count": 6.0,
+   "brand": "Crucial",
+   "item_number": "9SIBTK0MCP4135"
+  }
+ },
+ "rightmove_new00": {
+  "values": {
+   "address": "Holders Hill Road, London England, NW4",
+   "price": 435000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "TAUK, Covering Nationwide"
+  }
+ },
+ "rightmove_new01": {
+  "values": {
+   "address": "Strand, London, WC2R",
+   "price": 2000000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Savills, Mayfair"
+  }
+ },
+ "rightmove_new02": {
+  "values": {
+   "address": "China Court, Asher Way, London, E1W",
+   "price": 680000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Cluttons, Wapping - Sales"
+  }
+ },
+ "rightmove_new03": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 580000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_new04": {
+  "values": {
+   "address": "Rose Hill Park West, Sutton, SM1",
+   "price": 575000.0,
+   "bedrooms": 3.0,
+   "bathrooms": 1.0,
+   "property_type": "Semi-Detached",
+   "tenure": null,
+   "agent": "Gascoigne Pees, Sutton"
+  }
+ },
+ "rightmove_new05": {
+  "values": {
+   "address": "Adriatic Apartments, Western Gateway, Canning Town, Newham, London",
+   "price": 340000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Flat",
+   "tenure": "Leasehold",
+   "agent": "Victoria Haaris LTD, London"
+  }
+ },
+ "rightmove_new06": {
+  "values": {
+   "address": "Hoola West Tower, Tidal Basin Road, Silvertown, E16",
+   "price": 490000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Jameson Knight Wapping, London"
+  }
+ },
+ "rightmove_new07": {
+  "values": {
+   "address": "Trinity Grove, London, SE10",
+   "price": 550000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "End of Terrace",
+   "tenure": null,
+   "agent": "Winkworth, Greenwich"
+  }
+ },
+ "rightmove_new08": {
+  "values": {
+   "address": "Kew Bridge Rise, Brentford, London, TW8 0EX",
+   "price": 615000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_new09": {
+  "values": {
+   "address": "Kew Bridge Rise, Brentford, London, TW8 0EX",
+   "price": 550000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ }
+}

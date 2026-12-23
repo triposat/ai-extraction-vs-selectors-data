@@ -1,0 +1,31 @@
+# AI extraction and AI-written selectors: test data
+
+Data behind the ScrapingBee guide "AI Extraction or AI-Written Selectors? Cost per 1,000 Pages". Test date: 2026-12-22.
+
+Run `python score.py` to reproduce the accuracy figures. It needs only Python.
+
+## Method
+
+- 100 pages, 20 from each of 5 sites. The first 3 pages of each site (`_00` to `_02`) were samples for writing selectors. The other 85 pages were used only for scoring.
+- 41 more pages from the same sites were tested afterwards. That test covers fields shown as page text. It leaves out Newegg ratings and exact BBC publication times, which the pages store in attributes and metadata.
+- gpt-6-luna and gpt-6.2-sol ran at low reasoning effort with the field descriptions in `fields.json`. gpt-6-luna ran twice on each input, and gpt-6.2-sol ran once. The guide uses the first run.
+- gpt-6.2-sol at medium reasoning effort wrote 3 separate rule sets from 1 sample page and 3 from 3 sample pages.
+- For the 41 pages, `ai_extract_rules` used the descriptions in `new_pages_fields.json`. They were rewritten after the first test, before these pages were fetched.
+- Break dates come from Wayback Machine copies over 18 months, with 3 copies per site and date.
+
+## Files
+
+| File | Content |
+|---|---|
+| `urls.json`, `new_pages_urls.json` | Page URLs |
+| `fields.json`, `new_pages_fields.json` | Field names, descriptions, and types |
+| `answers.json`, `new_pages_answers.json` | Checked values. A list holds accepted alternatives, or all names for `authors` |
+| `rules/` | The generated selectors |
+| `results/` | Values returned by each method, with token counts for the LLM runs |
+| `breaks.json` | Age in weeks of the markup change found on each site |
+| `trim.py` | The HTML trimming function from the guide |
+| `pipeline/` | The Newegg pipeline, its extract rules, the audit script, and the 20 product URLs |
+
+`trim.py` needs `lxml`. The pipeline needs `scrapingbee` 2.2.0, a ScrapingBee API key in `SCRAPINGBEE_API_KEY`, and a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
+
+The pages change over time, so new requests can return different values. Page HTML is not included.
