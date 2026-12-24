@@ -1,0 +1,28 @@
+{
+ "name": {
+  "selector": "#prod-right-side h1",
+  "output": "text"
+ },
+ "price": {
+  "selector": "#prod-price [itemprop=\"price\"]",
+  "output": "@content"
+ },
+ "regular_price": {
+  "selector": "#prod-price .strikethrough",
+  "output": "text"
+ },
+ "price_10": {
+  "selector": "/descendant::table[contains(@class,'quantityDiscount')][1]//tr[(number(substring-before(td[1],'-'))<=10 and number(substring-after(td[1],'-'))>=10) or number(substring-before(td[1],'+'))<=10]/td[2]",
+  "output": "text",
+  "selector_type": "xpath"
+ },
+ "product_id": {
+  "selector": "#prod-right-side .product_id span",
+  "output": "text"
+ },
+ "stock": {
+  "selector": "//div[contains(@class,'mobile-text-margins')][not(*)][normalize-space()] | //*[@id='prod-stock']//*[@itemprop='availability'][not(preceding-sibling::text()[normalize-space()])]",
+  "output": "text",
+  "selector_type": "xpath"
+ }
+}

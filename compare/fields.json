@@ -1,0 +1,26 @@
+{
+ "name": {
+  "description": "product name as shown in the main heading",
+  "type": "string"
+ },
+ "price": {
+  "description": "current price in US dollars that a buyer pays for one unit, after any discount",
+  "type": "number"
+ },
+ "regular_price": {
+  "description": "struck-through original price in US dollars, null unless a struck-through price is shown for this product",
+  "type": "number"
+ },
+ "price_10": {
+  "description": "price per unit in US dollars when buying 10 units, from the Qty Discount table, null if there is no table",
+  "type": "number"
+ },
+ "product_id": {
+  "description": "number after the label Product ID",
+  "type": "string"
+ },
+ "stock": {
+  "description": "stock status text, for example In stock, 21 in stock, Out of stock, or No longer stocked",
+  "type": "string"
+ }
+}

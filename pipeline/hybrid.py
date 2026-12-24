@@ -1,3 +1,4 @@
+import base64
 import json
 import os
 import re
@@ -20,7 +21,7 @@ BASELINE = Path("baseline.json")  # shares from a first run that you checked you
 MAX_RISE = 0.20  # hold the data when a share rises by more than 20 points
 RARELY_EMPTY = 0.02  # a baseline share of 2% or less gets the stricter limit below
 MAX_RISE_RARE = 0.05  # 5 points
-PAGES = Path("pages")  # HTML of every page where a selector found nothing
+PAGES = Path("pages")  # screenshot and HTML of every page where a selector found nothing
 
 
 def scrape(url, **params):
@@ -36,21 +37,23 @@ def number(text):
     return float(match.group().replace(",", "")) if match else None
 
 
-def save_page(url, page_html):
-    """Keep the HTML, so that you can open the exact page that gave an empty field."""
+def save_page(url, response):
+    """Keep the screenshot and the HTML, so that you can see the exact page that gave an empty field."""
     PAGES.mkdir(exist_ok=True)
     name = re.sub(r"\W+", "-", url)[-100:]
-    (PAGES / f"{name}.html").write_text(page_html, encoding="utf-8")
+    if response.get("screenshot"):
+        (PAGES / f"{name}.png").write_bytes(base64.b64decode(response["screenshot"]))
+    (PAGES / f"{name}.html").write_text(response["html"], encoding="utf-8")
 
 
 def extract(url):
     """Read the page with selectors, and call the AI only for an endurance value written in the text."""
-    response, credits = scrape(url, json_response=True, add_html=True)
+    response, credits = scrape(url, json_response=True, add_html=True, screenshot=True)
     page = response["body"]
     row = {"title": page["title"], "price": number(page["price"])}
     row |= {"read_mbps": number(page["read_speed"]), "endurance_tb": number(page["endurance"])}
     if not all(row.values()):
-        save_page(url, response["html"])
+        save_page(url, response)
     if not row["title"]:
         return row, credits, "CHECK: no title"
     if row["endurance_tb"] is not None:

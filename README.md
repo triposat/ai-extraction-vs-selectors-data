@@ -12,6 +12,7 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 - gpt-6.2-sol at medium reasoning effort wrote 3 separate rule sets from 1 sample page and 3 from 3 sample pages.
 - For the 41 pages, `ai_extract_rules` used the descriptions in `new_pages_fields.json`. They were rewritten after the first test, before these pages were fetched.
 - The repair test used Wayback Machine copies over 18 months, with up to 3 copies per site and date. Claude Sonnet 5.6 wrote rules from 3 archived pages per site, and the rules ran on every later copy. When a field stopped working for good, the model wrote new rules from the next 3 pages. The test ran 3 times, and each run needed the same number of repairs. `breaks.json` shows the first run.
+- The Adafruit rules were written by Claude Sonnet 5.6 from 3 other product pages. Run `python compare.py` in the `compare` folder to repeat that test. It uses about 140 ScrapingBee credits.
 
 ## Files
 
@@ -25,7 +26,8 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 | `breaks.json` | Weeks followed and repairs for each site, with the dates and fields |
 | `trim.py` | The HTML trimming function from the guide |
 | `pipeline/` | The Newegg pipeline, its extract rules, the audit script, and the 20 product URLs |
+| `compare/` | The comparison script from the guide, with rules, field descriptions, and URLs for 20 Adafruit product pages |
 
-`trim.py` needs `lxml`. The pipeline needs `scrapingbee` 2.2.0, a ScrapingBee API key in `SCRAPINGBEE_API_KEY`, and a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
+`trim.py` needs `lxml`. The pipeline and `compare/` need `scrapingbee` 2.2.0 and a ScrapingBee API key in `SCRAPINGBEE_API_KEY`. The pipeline also needs a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
 
 The pages change over time, so new requests can return different values. Page HTML is not included.
