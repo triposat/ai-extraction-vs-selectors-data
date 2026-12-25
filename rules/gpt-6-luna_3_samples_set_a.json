@@ -1,0 +1,147 @@
+{
+ "newegg": {
+  "title": {
+   "selector": "h1.product-title",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": "#product-content",
+   "output": "text",
+   "transform": "number"
+  },
+  "list_price": {
+   "selector": ".product-price--x .price-was-data",
+   "output": "text",
+   "transform": "number"
+  },
+  "rating": {
+   "selector": ".product-reviews .product-rating > i[title]",
+   "output": "@title",
+   "transform": "number"
+  },
+  "review_count": {
+   "selector": ".product-reviews .product-rating > .item-rating-num",
+   "output": "text",
+   "transform": "number"
+  },
+  "brand": {
+   "selector": "//table[contains(@class,'table-horizontal')]//tr[th[normalize-space()='Brand']]/td",
+   "output": "text",
+   "transform": "text"
+  },
+  "item_number": {
+   "selector": ".breadcrumbs li.is-active h2 em",
+   "output": "text",
+   "transform": "text"
+  }
+ },
+ "ikea": {
+  "name": {
+   "selector": ".pipcom-price-module__name-decorator",
+   "output": "text",
+   "transform": "text"
+  },
+  "description": {
+   "selector": ".pipcom-price-module__description",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": ".pipcom-price-module__current-price .pipcom-price__sr-text",
+   "output": "text",
+   "transform": "number"
+  },
+  "rating": {
+   "selector": ".pipf-rating__sr-only",
+   "output": "text",
+   "transform": "number"
+  },
+  "review_count": {
+   "selector": ".pipf-rating__label",
+   "output": "text",
+   "transform": "number"
+  },
+  "article_number": {
+   "selector": "#overview .pipf-product-identifier__value",
+   "output": "text",
+   "transform": "text"
+  }
+ },
+ "rightmove": {
+  "address": {
+   "selector": "h1[itemprop='streetAddress']",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": "[data-testid='primaryPrice']",
+   "output": "text",
+   "transform": "number"
+  },
+  "bedrooms": {
+   "selector": "#info-reel [data-testid='info-reel-BEDROOMS-text']",
+   "output": "text",
+   "transform": "number"
+  },
+  "bathrooms": {
+   "selector": "#info-reel [data-testid='info-reel-BATHROOMS-text']",
+   "output": "text",
+   "transform": "number"
+  },
+  "property_type": {
+   "selector": "#info-reel [data-testid='info-reel-PROPERTY_TYPE-text']",
+   "output": "text",
+   "transform": "text"
+  },
+  "tenure": {
+   "selector": "#info-reel [data-testid='info-reel-tenure-button'] dd",
+   "output": "text",
+   "transform": "text"
+  },
+  "agent": {
+   "selector": "[data-testid='branchName'] a",
+   "output": "text",
+   "transform": "list"
+  }
+ },
+ "greenhouse": {
+  "title": {
+   "selector": "meta[property=\"og:title\"]",
+   "output": "@content",
+   "transform": "text"
+  },
+  "location": {
+   "selector": "meta[property=\"og:description\"]",
+   "output": "@content",
+   "transform": "text"
+  },
+  "salary_min": {
+   "selector": "//div[contains(@class,'job__pay-ranges')]//p[contains(@class,'body') and not(contains(@class,'body--medium'))]/bdi[1]",
+   "output": "text",
+   "transform": "number"
+  },
+  "salary_max": {
+   "selector": "//div[contains(@class,'job__pay-ranges')]//p[contains(@class,'body') and not(contains(@class,'body--medium'))]/bdi[2]",
+   "output": "text",
+   "transform": "number"
+  }
+ },
+ "bbc": {
+  "headline": {
+   "selector": "article h1",
+   "output": "text",
+   "transform": "text"
+  },
+  "published": {
+   "selector": "meta[name=\"cXenseParse:publishtime\"]",
+   "output": "@content",
+   "transform": "text"
+  },
+  "authors": {
+   "selector": "span[data-testid=\"byline-contributors\"] span[class*=\"AuthorName\"]",
+   "output": "text",
+   "transform": "list"
+  }
+ }
+}

@@ -1,0 +1,942 @@
+{
+ "newegg_00": {
+  "values": {
+   "title": "Kingston NV3 M.2 2280 1TB PCIe 4.0 x4 NVMe Internal Solid State Drive (SSD) up to 6,000 MB/s sequential read SNV3S/1000G",
+   "price": 135.98,
+   "list_price": 146.0,
+   "rating": 4.6,
+   "review_count": 125.0,
+   "brand": "Kingston",
+   "item_number": "9SIC3U3MBX6159"
+  }
+ },
+ "newegg_01": {
+  "values": {
+   "title": "SAMSUNG SSD 990 PRO 4TB, PCIe Gen4 M.2 2280, Seq. Read Speeds Up-to 7,450MB/s for High End Computing, Gaming, and Heavy Duty Workstations (MZ-V9P4T0B/AM) Non-Heatsink",
+   "price": 779.95,
+   "list_price": 784.89,
+   "rating": 4.8,
+   "review_count": 446.0,
+   "brand": "SAMSUNG",
+   "item_number": "9SIBFJRK5N5306"
+  }
+ },
+ "newegg_02": {
+  "values": {
+   "title": "SAMSUNG 990 PRO 2TB Internal SSD, PCIe Gen 4.0 x4, NVMe 2.0, M.2 2280, Up to 7450 MB/s Read, for High End Computing, Gaming, and Heavy Duty Workstations, MZ-V9P2T0B/AM, Without Heatsink",
+   "price": 408.99,
+   "list_price": 423.75,
+   "rating": 4.8,
+   "review_count": 866.0,
+   "brand": "SAMSUNG",
+   "item_number": "9SIBFJRK7T1631"
+  }
+ },
+ "newegg_03": {
+  "values": {
+   "title": "KingSpec XF Series 1TB M.2 2280 NVMe PCIe 4.0 x4 Internal SSD, XF-1TB-2280",
+   "price": 149.99,
+   "list_price": 150.0,
+   "rating": 5.0,
+   "review_count": 1.0,
+   "brand": "KingSpec",
+   "item_number": "N82E16820971014"
+  }
+ },
+ "newegg_04": {
+  "values": {
+   "title": "WD_BLACK SN7100 M.2 2280 1TB PCI-Express 4.0 x4 NVMe TLC 3D NAND Internal Solid State Drive (SSD) WDS100T4X0E",
+   "price": 160.99,
+   "list_price": 181.52,
+   "rating": 4.9,
+   "review_count": 30.0,
+   "brand": "Western Digital",
+   "item_number": "9SIC3U3MBY0489"
+  }
+ },
+ "newegg_05": {
+  "values": {
+   "title": "PNY CS900 1TB 2.5-Inch SATA III 3D NAND Internal SSD, Model SSD7CS900-1TB-RB",
+   "price": 137.74,
+   "list_price": null,
+   "rating": 4.3,
+   "review_count": 179.0,
+   "brand": "PNY",
+   "item_number": "9SIC0X3M706199"
+  }
+ },
+ "newegg_06": {
+  "values": {
+   "title": "Team Group T-Force G50 EVO M.2 2280 4TB PCIe Gen4.0 x4 with NVMe Internal SSD (TM8FGQ004T0C129)",
+   "price": 435.99,
+   "list_price": 485.99,
+   "rating": 4.8,
+   "review_count": 20.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820985406"
+  }
+ },
+ "newegg_07": {
+  "values": {
+   "title": "Team Group T-FORCE G50 M.2 2280 1TB PCIe 4.0 x4 with NVMe 1.4 TLC Internal Solid State Drive (SSD) TM8FFE001T0C129",
+   "price": 181.99,
+   "list_price": null,
+   "rating": 4.5,
+   "review_count": 128.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820985133"
+  }
+ },
+ "newegg_08": {
+  "values": {
+   "title": "Team Group MP44L TM8FPK500G0C101 500GB M.2 2280 PCIe 4.0 x4 NVMe 1.4 Internal SSD, Up to 5000 MBps Read, 4500 MBps Write",
+   "price": 83.99,
+   "list_price": 102.99,
+   "rating": 4.7,
+   "review_count": 177.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820331918"
+  }
+ },
+ "newegg_09": {
+  "values": {
+   "title": "Samsung Internal SSD 990 1TB, Read/Write Speeds Up to 7,150/6,450 MB/s, M.2 2280 PCI-Express 4.0 x4 NVMe (MZ-V9V1T0B/AM)",
+   "price": 189.99,
+   "list_price": 229.99,
+   "rating": 4.9,
+   "review_count": 35.0,
+   "brand": "SAMSUNG",
+   "item_number": "N82E16820147922"
+  }
+ },
+ "newegg_10": {
+  "values": {
+   "title": "Team Group T-FORCE VULCAN Z 2.5\" 512GB SATA III 3D NAND Internal Solid State Drive (SSD) T253TZ512G0C101",
+   "price": 64.99,
+   "list_price": 77.99,
+   "rating": 4.4,
+   "review_count": 558.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820331863"
+  }
+ },
+ "newegg_11": {
+  "values": {
+   "title": "Team Group NV5000 M.2 2280 2TB PCIe 4.0 x4 with NVMe Internal Solid State Drive (SSD) TM8FGM002T0C101",
+   "price": 281.99,
+   "list_price": 295.99,
+   "rating": 4.9,
+   "review_count": 14.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820985344"
+  }
+ },
+ "newegg_12": {
+  "values": {
+   "title": "Team Group T-FORCE G50 M.2 2280 4TB PCIe 4.0 x4 with NVMe 1.4 TLC Internal Solid State Drive (SSD) TM8FFE004T0C129",
+   "price": 519.99,
+   "list_price": null,
+   "rating": 4.5,
+   "review_count": 128.0,
+   "brand": "Team Group",
+   "item_number": "N82E16820985283"
+  }
+ },
+ "newegg_13": {
+  "values": {
+   "title": "Kingston NV3 2TB M.2 2280 PCIe 4.0 x4 NVMe Internal SSD, Model SNV3S/2000G, Part Number SNV2S/2000G, Up to 6000 MB/s Read and 5000 MB/s Write",
+   "price": 277.25,
+   "list_price": null,
+   "rating": 4.6,
+   "review_count": 125.0,
+   "brand": "Kingston",
+   "item_number": "9SIABT1KS65241"
+  }
+ },
+ "newegg_14": {
+  "values": {
+   "title": "SAMSUNG 990 PRO 1TB NVMe M.2 2280 Internal SSD with Heatsink Gaming Package, PCIe 4.0 x4, Up to 7,450 MB/s Read and 6,900 MB/s Write, PS5 Compatible, MZ-V9P1T0GW",
+   "price": 314.99,
+   "list_price": null,
+   "rating": 4.8,
+   "review_count": 53.0,
+   "brand": "SAMSUNG",
+   "item_number": "0D9-0009-00CP8"
+  }
+ },
+ "newegg_15": {
+  "values": {
+   "title": "MSI SPATIUM M470 PRO PCIe 4.0 x4 NVMe M.2 2280 2TB 3D NAND Internal Solid State Drive (SSD) - SM470PN2TB",
+   "price": 299.99,
+   "list_price": 319.99,
+   "rating": 5.0,
+   "review_count": 9.0,
+   "brand": "MSI",
+   "item_number": "N82E16820140063"
+  }
+ },
+ "newegg_16": {
+  "values": {
+   "title": "Silicon Power 1TB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5\" 7mm (0.28\") SSD Internal Solid State Drive (SU001TBSS3A55S25SN)",
+   "price": 121.79,
+   "list_price": 157.79,
+   "rating": 4.4,
+   "review_count": 194.0,
+   "brand": "Silicon Power",
+   "item_number": "9SIBDGPKHF5579"
+  }
+ },
+ "newegg_17": {
+  "values": {
+   "title": "KingSpec ONEBOOM X400 1TB M.2 2280 NVMe 1.4 PCIe 4.0 x4 Gaming SSD, Speed Up to 7400MB/s, 3D TLC NAND, Compatible for PS5",
+   "price": 163.99,
+   "list_price": 172.99,
+   "rating": 5.0,
+   "review_count": 1.0,
+   "brand": "KingSpec",
+   "item_number": "N82E16820971002"
+  }
+ },
+ "newegg_18": {
+  "values": {
+   "title": "SAMSUNG SSD 9100 PRO 2TB, PCIe 5.0 x4 M.2 2280, NVMe 2.0, Internal SSD, without heatsink, Seq. Read Speeds Up to 14,700MB/s, for AI Computing, Gaming, and Heavy Duty Workstations (MZ-VAP2T0B/AM)",
+   "price": 392.99,
+   "list_price": null,
+   "rating": 4.9,
+   "review_count": 1316.0,
+   "brand": "SAMSUNG",
+   "item_number": "9SIAG5BKNH2374"
+  }
+ },
+ "newegg_19": {
+  "values": {
+   "title": "Silicon Power 2TB NVMe PCIe Gen3 x4 M.2 2280 SSD (SU002TBP34A60M28SN)",
+   "price": 239.79,
+   "list_price": 242.79,
+   "rating": 4.3,
+   "review_count": 391.0,
+   "brand": "Silicon Power",
+   "item_number": "9SIBDGPJ4H6279"
+  }
+ },
+ "ikea_00": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 15 3/4x11x79 1/2 \"",
+   "price": "$59.00Price $ 59.00",
+   "rating": 4.7,
+   "review_count": 1739.0,
+   "article_number": "505.220.40"
+  }
+ },
+ "ikea_01": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 31 1/2x11x79 1/2 \"",
+   "price": "$65.00Price $ 65.00, Regular price: $79.00",
+   "rating": 4.5,
+   "review_count": 2177.0,
+   "article_number": "205.220.46"
+  }
+ },
+ "ikea_02": {
+  "values": {
+   "name": "BILLY / OXBERG",
+   "description": "Bookcase with panel/glass doors, white, 31 1/2x11 3/4x79 1/2 \"",
+   "price": "$155.00Price $ 155.00, Regular price: $169.00",
+   "rating": 4.7,
+   "review_count": 397.0,
+   "article_number": "995.814.86"
+  }
+ },
+ "ikea_03": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 63x11x79 1/2 \"",
+   "price": "$130.00Price $ 130.00, Regular price: $158.00",
+   "rating": 4.7,
+   "review_count": 863.0,
+   "article_number": "895.815.14"
+  }
+ },
+ "ikea_04": {
+  "values": {
+   "name": "LAIVA",
+   "description": "Bookcase, black-brown, 24 3/8x65 \"",
+   "price": "$39.99Price $ 39.99",
+   "rating": 4.5,
+   "review_count": 1459.0,
+   "article_number": "401.785.91"
+  }
+ },
+ "ikea_05": {
+  "values": {
+   "name": "SKRUVBY",
+   "description": "Bookcase, black-blue, 23 5/8x55 1/8 \"",
+   "price": "$99.00Price $ 99.00",
+   "rating": 4.0,
+   "review_count": 233.0,
+   "article_number": "205.203.54"
+  }
+ },
+ "ikea_06": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 31 1/2x11x41 3/4 \"",
+   "price": "$49.00Price $ 49.00",
+   "rating": 4.5,
+   "review_count": 1063.0,
+   "article_number": "905.220.43"
+  }
+ },
+ "ikea_07": {
+  "values": {
+   "name": "HAUGA",
+   "description": "High cabinet with 2 doors, white, 27 1/2x78 3/8 \"",
+   "price": "$199.00Price $ 199.00",
+   "rating": 4.7,
+   "review_count": 837.0,
+   "article_number": "204.150.46"
+  }
+ },
+ "ikea_08": {
+  "values": {
+   "name": "BILLY",
+   "description": "Height extension unit, white, 31x11x14 \"",
+   "price": "$30.00Price $ 30.00",
+   "rating": 4.5,
+   "review_count": 289.0,
+   "article_number": "805.252.78"
+  }
+ },
+ "ikea_09": {
+  "values": {
+   "name": "BILLY / OXBERG",
+   "description": "Bookcase with doors, white, 31 1/2x11 3/4x41 3/4 \"",
+   "price": "$109.00Price $ 109.00",
+   "rating": 4.5,
+   "review_count": 321.0,
+   "article_number": "095.712.36"
+  }
+ },
+ "ikea_10": {
+  "values": {
+   "name": "BILLY / OXBERG",
+   "description": "Bookcase with doors, white, 31 1/2x11 3/4x79 1/2 \"",
+   "price": "$125.00Price $ 125.00, Regular price: $139.00",
+   "rating": 4.6,
+   "review_count": 276.0,
+   "article_number": "395.814.94"
+  }
+ },
+ "ikea_11": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 78 3/4x11x93 1/4 \"",
+   "price": "$274.00Price $ 274.00, Regular price: $302.00",
+   "rating": 4.7,
+   "review_count": 125.0,
+   "article_number": "595.815.15"
+  }
+ },
+ "ikea_12": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, black oak effect, 15 3/4x11x41 3/4 \"",
+   "price": "$49.00Price $ 49.00",
+   "rating": 4.6,
+   "review_count": 740.0,
+   "article_number": "304.773.31"
+  }
+ },
+ "ikea_13": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase combination/crn solution, white, 37 3/8/37 3/8x11x79 1/2 \"",
+   "price": "$190.00Price $ 190.00",
+   "rating": 4.1,
+   "review_count": 97.0,
+   "article_number": "495.815.11"
+  }
+ },
+ "ikea_14": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase, white, 15 3/4x11x93 1/4 \"",
+   "price": "$84.00Price $ 84.00",
+   "rating": 4.7,
+   "review_count": 210.0,
+   "article_number": "895.815.09"
+  }
+ },
+ "ikea_15": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase with glass doors, dark blue, 31 1/2x11 3/4x79 1/2 \"",
+   "price": "$199.00Price $ 199.00",
+   "rating": 4.7,
+   "review_count": 345.0,
+   "article_number": "203.238.05"
+  }
+ },
+ "ikea_16": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase combination, white, 94 1/2x11x41 3/4 \"",
+   "price": "$147.00Price $ 147.00",
+   "rating": 4.6,
+   "review_count": 194.0,
+   "article_number": "195.815.17"
+  }
+ },
+ "ikea_17": {
+  "values": {
+   "name": "HEMNES",
+   "description": "Storage combination w doors/drawers, gray-green/light brown stained, 106 1/4x77 1/2 \"",
+   "price": "$1,247.00Price $ 1247.00",
+   "rating": 3.9,
+   "review_count": 72.0,
+   "article_number": "395.910.68"
+  }
+ },
+ "ikea_18": {
+  "values": {
+   "name": "BILLY",
+   "description": "Bookcase corner comb w ext units, white, 53 1/2/53 1/2x11x93 1/4 \"",
+   "price": "$287.00Price $ 287.00, Regular price: $315.00",
+   "rating": 4.7,
+   "review_count": 49.0,
+   "article_number": "995.815.04"
+  }
+ },
+ "ikea_19": {
+  "values": {
+   "name": "BRIMNES",
+   "description": "Bookcase, white, 23 5/8x74 3/4 \"",
+   "price": "$149.00Price $ 149.00",
+   "rating": 4.7,
+   "review_count": 1313.0,
+   "article_number": "903.012.25"
+  }
+ },
+ "rightmove_00": {
+  "values": {
+   "address": "Bentinck House, 34 Monck Street, Westminster, London, SW1P",
+   "price": 1000000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Savills, Westminster"
+  }
+ },
+ "rightmove_01": {
+  "values": {
+   "address": "Cecilia Road, London, E8",
+   "price": 575000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Stirling Ackroyd Sales, Dalston"
+  }
+ },
+ "rightmove_02": {
+  "values": {
+   "address": "Kent Building, Hope Street, London, E14",
+   "price": 450000.0,
+   "bedrooms": null,
+   "bathrooms": 1.0,
+   "property_type": "Studio",
+   "tenure": "Leasehold",
+   "agent": "Jameson Knight Wapping, London"
+  }
+ },
+ "rightmove_03": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 565000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_04": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 580000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_05": {
+  "values": {
+   "address": "Keirin Road, Stratford, Newham, London",
+   "price": 1225000.0,
+   "bedrooms": 4.0,
+   "bathrooms": 3.0,
+   "property_type": "Town House",
+   "tenure": null,
+   "agent": "FMX PROPERTIES LTD, London"
+  }
+ },
+ "rightmove_06": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 575000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_07": {
+  "values": {
+   "address": "Apartment A, Carnation Way, London",
+   "price": 950000.0,
+   "bedrooms": 1.0,
+   "bathrooms": 2.0,
+   "property_type": "Apartment",
+   "tenure": null,
+   "agent": "CHARLES WILLIAM PROPERTY INVESTMENT, London"
+  }
+ },
+ "rightmove_08": {
+  "values": {
+   "address": "St. George Wharf, London, SW8",
+   "price": 1325000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Jameson Knight Wapping, London"
+  }
+ },
+ "rightmove_09": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 595000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_10": {
+  "values": {
+   "address": "Sherwood Park Road, Sutton, SM1",
+   "price": 775000.0,
+   "bedrooms": 5.0,
+   "bathrooms": 2.0,
+   "property_type": "Semi-Detached",
+   "tenure": null,
+   "agent": "Winkworth, Cheam"
+  }
+ },
+ "rightmove_11": {
+  "values": {
+   "address": "St. Ann's Road, London, N153TH",
+   "price": 605000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_12": {
+  "values": {
+   "address": "Barrier Point Road, Royal Docks, London, E16",
+   "price": 440000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "property_type": "Flat",
+   "tenure": "Leasehold",
+   "agent": "Chase Evans, Docklands"
+  }
+ },
+ "rightmove_13": {
+  "values": {
+   "address": "Glebe Road, Cheam, Sutton, SM2",
+   "price": 1200000.0,
+   "bedrooms": 4.0,
+   "bathrooms": 3.0,
+   "property_type": "Detached",
+   "tenure": null,
+   "agent": "Winkworth, Cheam"
+  }
+ },
+ "rightmove_14": {
+  "values": {
+   "address": "Sky Gardens, Wandsworth Road, London, SW8",
+   "price": 560000.0,
+   "bedrooms": 1.0,
+   "bathrooms": 1.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Jameson Knight Wapping, London"
+  }
+ },
+ "rightmove_15": {
+  "values": {
+   "address": "Prince's Square, London, W2",
+   "price": 599000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Jameson Knight Wapping, London"
+  }
+ },
+ "rightmove_16": {
+  "values": {
+   "address": "Kew Bridge Rise, Brentford, London, TW8 0EX",
+   "price": 630000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_17": {
+  "values": {
+   "address": "Kew Bridge Rise, Brentford, London, TW8 0EX",
+   "price": 635000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "rightmove_18": {
+  "values": {
+   "address": "Churchill Gardens, Pimlico, London, SW1V",
+   "price": 435000.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "property_type": "Flat",
+   "tenure": "Leasehold",
+   "agent": "John D Wood & Co. Sales, Belgravia"
+  }
+ },
+ "rightmove_19": {
+  "values": {
+   "address": "Kew Bridge Rise, Brentford, London, TW8 0EX",
+   "price": 610000.0,
+   "bedrooms": 2.0,
+   "bathrooms": null,
+   "property_type": "Apartment",
+   "tenure": "Leasehold",
+   "agent": "Hill Residential Limited"
+  }
+ },
+ "greenhouse_00": {
+  "values": {
+   "title": "Senior Manager, Developer Solutions",
+   "location": "San Francisco Bay Area or New York Metropolitan Area",
+   "salary_min": 232000.0,
+   "salary_max": 261000.0
+  }
+ },
+ "greenhouse_01": {
+  "values": {
+   "title": "Content Strategist",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "salary_min": 127000.0,
+   "salary_max": 269000.0
+  }
+ },
+ "greenhouse_02": {
+  "values": {
+   "title": "Director, Business Development - Platform Partnerships",
+   "location": "San Francisco Bay Area",
+   "salary_min": 280000.0,
+   "salary_max": 315000.0
+  }
+ },
+ "greenhouse_03": {
+  "values": {
+   "title": "Business Systems Analyst",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "salary_min": 105000.0,
+   "salary_max": 245000.0
+  }
+ },
+ "greenhouse_04": {
+  "values": {
+   "title": "Customer Activation Manager (São Paulo, Brazil)",
+   "location": "São Paulo, Brazil",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_05": {
+  "values": {
+   "title": "Director, Global Legal Response Operations",
+   "location": "San Francisco Bay Area, New York, Washington, D.C.",
+   "salary_min": 216000.0,
+   "salary_max": 243000.0
+  }
+ },
+ "greenhouse_06": {
+  "values": {
+   "title": "Account Executive, Enterprise (Bengaluru, India)",
+   "location": "Bengaluru, India",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_07": {
+  "values": {
+   "title": "Account Executive, SMB (Berlin, Germany)",
+   "location": "Berlin, Germany",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_08": {
+  "values": {
+   "title": "Senior Account Executive, Strategic Accounts UK&I + Northern Europe",
+   "location": "London, United Kingdom",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_09": {
+  "values": {
+   "title": "Renewals Associate",
+   "location": "Remote - US",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_10": {
+  "values": {
+   "title": "Business Development Representative",
+   "location": "Austin, TX",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_11": {
+  "values": {
+   "title": "Account Executive, Enterprise (Seoul, South Korea)",
+   "location": "Seoul, South Korea",
+   "salary_min": null,
+   "salary_max": null
+  }
+ },
+ "greenhouse_12": {
+  "values": {
+   "title": "Data Engineer",
+   "location": "San Francisco Bay Area",
+   "salary_min": 160000.0,
+   "salary_max": 200000.0
+  }
+ },
+ "greenhouse_13": {
+  "values": {
+   "title": "Staff Software Engineer, Machine Learning (Consumer Revenue)",
+   "location": "San Francisco Bay Area",
+   "salary_min": 272000.0,
+   "salary_max": 340000.0
+  }
+ },
+ "greenhouse_14": {
+  "values": {
+   "title": "Senior Machine Learning Engineer (Growth)",
+   "location": "San Francisco Bay Area",
+   "salary_min": 220000.0,
+   "salary_max": 275000.0
+  }
+ },
+ "greenhouse_15": {
+  "values": {
+   "title": "Account Executive, Corporate",
+   "location": "Remote - US",
+   "salary_min": 231200.0,
+   "salary_max": 282200.0
+  }
+ },
+ "greenhouse_16": {
+  "values": {
+   "title": "Staff Data Engineer",
+   "location": "San Francisco Bay Area",
+   "salary_min": 248000.0,
+   "salary_max": 310000.0
+  }
+ },
+ "greenhouse_17": {
+  "values": {
+   "title": "Deal Desk Senior Manager",
+   "location": "Remote - US",
+   "salary_min": 174200.0,
+   "salary_max": 228600.0
+  }
+ },
+ "greenhouse_18": {
+  "values": {
+   "title": "Customer Success Manager",
+   "location": "Remote - US",
+   "salary_min": 128000.0,
+   "salary_max": 166900.0
+  }
+ },
+ "greenhouse_19": {
+  "values": {
+   "title": "Account Executive, SMB",
+   "location": "San Francisco, CA • New York, NY",
+   "salary_min": 70500.0,
+   "salary_max": 70500.0
+  }
+ },
+ "bbc_00": {
+  "values": {
+   "headline": "Many at Stanford want to know why a student charged with rape returned to class",
+   "published": "2026-12-21T02:48:07.313Z",
+   "authors": "Ione Wells"
+  }
+ },
+ "bbc_01": {
+  "values": {
+   "headline": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+   "published": "2026-12-20T22:03:12.022Z",
+   "authors": "Zola Hargreaves, Gwenno Robinson,"
+  }
+ },
+ "bbc_02": {
+  "values": {
+   "headline": "New York City parents get a free night off just before the holidays",
+   "published": "2026-12-22T00:48:32.320Z",
+   "authors": "Grace Eliza Goodwin"
+  }
+ },
+ "bbc_03": {
+  "values": {
+   "headline": "Rock band from 1990s to reunite for 'one last' gig",
+   "published": "2026-12-21T05:57:53.068Z",
+   "authors": "Lucie Lewis"
+  }
+ },
+ "bbc_04": {
+  "values": {
+   "headline": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
+   "published": "2026-12-22T02:05:56.694Z",
+   "authors": "Nada Tawfik"
+  }
+ },
+ "bbc_05": {
+  "values": {
+   "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+   "published": "2026-12-21T23:29:11.511Z",
+   "authors": "Max Matza, Caitriona Perry,"
+  }
+ },
+ "bbc_06": {
+  "values": {
+   "headline": "Scientists examine giant fish found by dog walker",
+   "published": "2026-12-21T11:53:22.805Z",
+   "authors": "Henry Godfrey-Evans"
+  }
+ },
+ "bbc_07": {
+  "values": {
+   "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "published": "2026-12-21T02:09:25.551Z",
+   "authors": "Kwasi Asiedu and Brandon Drenon"
+  }
+ },
+ "bbc_08": {
+  "values": {
+   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "published": "2026-12-21T10:22:56.679Z",
+   "authors": "Cachella Smith"
+  }
+ },
+ "bbc_09": {
+  "values": {
+   "headline": "Hormuz ship attacks reach new weekly record",
+   "published": "2026-12-21T14:02:10.183Z",
+   "authors": "Thomas Copeland"
+  }
+ },
+ "bbc_10": {
+  "values": {
+   "headline": "'Dunesday' helps smash US box office record with $465m weekend",
+   "published": "2026-12-20T19:23:35.106Z",
+   "authors": "Tom McArthur"
+  }
+ },
+ "bbc_11": {
+  "values": {
+   "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "published": "2026-12-22T03:30:59.093Z",
+   "authors": "Sareen Habeshian"
+  }
+ },
+ "bbc_12": {
+  "values": {
+   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "published": "2026-12-21T21:39:09.269Z",
+   "authors": "Ana Faguy,, Jonathan Josephs"
+  }
+ },
+ "bbc_13": {
+  "values": {
+   "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "published": "2026-12-21T23:06:49.890Z",
+   "authors": "Janhavee Moole"
+  }
+ },
+ "bbc_14": {
+  "values": {
+   "headline": "Ex-husband jailed for life for Joanne Young rape and abuse",
+   "published": "2026-12-21T17:09:50.583Z",
+   "authors": "Fiona Lamdin,, Beth Cruse,, Bea Swallow,"
+  }
+ },
+ "bbc_15": {
+  "values": {
+   "headline": "US passes bill to ban prediction market bets on death and war",
+   "published": "2026-12-22T01:59:48.995Z",
+   "authors": "Osmond Chia"
+  }
+ },
+ "bbc_16": {
+  "values": {
+   "headline": "Why I'm choosing to spend Christmas alone",
+   "published": "2026-12-22T00:50:11.725Z",
+   "authors": "Ashitha Nagesh"
+  }
+ },
+ "bbc_17": {
+  "values": {
+   "headline": "Aliens and Terminator actor Lance Henriksen dies at 86",
+   "published": "2026-12-21T13:01:36.000Z",
+   "authors": "Helen Bushby"
+  }
+ },
+ "bbc_18": {
+  "values": {
+   "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "published": "2026-12-21T19:58:49.050Z",
+   "authors": "David Gritten"
+  }
+ },
+ "bbc_19": {
+  "values": {
+   "headline": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+   "published": "2026-12-21T10:11:38.670Z",
+   "authors": "Sean Coughlan"
+  }
+ }
+}

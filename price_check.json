@@ -1,0 +1,267 @@
+[
+ {
+  "url": "https://www.ikea.com/us/en/p/simrishamn-table-lamp-chrome-plated-opal-glass-40437684/",
+  "selector": 99.99,
+  "ai_extract_rules": 99.99
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/vimle-sofa-johanneshov-brown-beige-s59635113/",
+  "selector": 1099.0,
+  "ai_extract_rules": 1099.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/saltsjoebaden-3-seat-sofa-blekinge-white-s79579192/",
+  "selector": 499.0,
+  "ai_extract_rules": 499.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/jaettebo-3-5-seat-mod-sofa-w-chaise-armrests-samsala-dark-blue-s19617615/",
+  "selector": 3085.0,
+  "ai_extract_rules": 3085.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/solklint-table-lamp-brass-gray-clear-glass-10464283/",
+  "selector": 29.99,
+  "ai_extract_rules": 29.99
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/micke-desk-black-brown-10244743/",
+  "selector": 109.99,
+  "ai_extract_rules": 109.99
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/glostad-sofa-knisa-dark-gray-40595942/",
+  "selector": 199.0,
+  "ai_extract_rules": 199.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/saltmyran-sofa-oereryd-blue-70618522/",
+  "selector": 399.0,
+  "ai_extract_rules": 399.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/alex-desk-white-80483438/",
+  "selector": 249.99,
+  "ai_extract_rules": 249.99
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/ekholma-sofa-hakebo-dark-gray-s69537414/",
+  "selector": 799.0,
+  "ai_extract_rules": 799.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/saltsjoebaden-sofa-with-chaise-blekinge-white-s09579204/",
+  "selector": 699.0,
+  "ai_extract_rules": 699.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/kivik-sectional-4-seat-with-chaise-somneryd-light-brown-beige-s79641599/",
+  "selector": 1489.99,
+  "ai_extract_rules": 1489.99
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/saltsjoebaden-sofa-with-chaise-tonerud-red-brown-s89627569/",
+  "selector": 749.0,
+  "ai_extract_rules": 749.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/lagkapten-alex-desk-black-brown-black-s69417690/",
+  "selector": 317.49,
+  "ai_extract_rules": 317.49
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/micke-corner-workstation-white-50250713/",
+  "selector": 299.99,
+  "ai_extract_rules": 299.99
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96695172",
+  "selector": 250000.0,
+  "ai_extract_rules": 250000.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/saltsjoebaden-sofa-with-chaise-fridtuna-light-beige-s69602145/",
+  "selector": 799.0,
+  "ai_extract_rules": 799.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96712704",
+  "selector": 210000.0,
+  "ai_extract_rules": 210000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/93268347",
+  "selector": 90000.0,
+  "ai_extract_rules": 90000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96715611",
+  "selector": 255000.0,
+  "ai_extract_rules": 255000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/93862863",
+  "selector": 440000.0,
+  "ai_extract_rules": 440000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96692973",
+  "selector": 499950.0,
+  "ai_extract_rules": 499950.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/89305812",
+  "selector": 450000.0,
+  "ai_extract_rules": 450000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96711948",
+  "selector": 255000.0,
+  "ai_extract_rules": 255000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/91222293",
+  "selector": 595000.0,
+  "ai_extract_rules": 595000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/93455262",
+  "selector": 190000.0,
+  "ai_extract_rules": 190000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/173375711",
+  "selector": 138500.0,
+  "ai_extract_rules": 138500.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/95395509",
+  "selector": 105000.0,
+  "ai_extract_rules": 105000.0
+ },
+ {
+  "url": "https://www.ikea.com/us/en/p/kivik-3-seat-sofa-with-chaise-kelinge-brown-red-s29637566/",
+  "selector": 1249.0,
+  "ai_extract_rules": 1249.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96712443",
+  "selector": 650000.0,
+  "ai_extract_rules": 650000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96713973",
+  "selector": 240000.0,
+  "ai_extract_rules": 240000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96718251",
+  "selector": 250000.0,
+  "ai_extract_rules": 250000.0
+ },
+ {
+  "url": "https://www.adafruit.com/product/5925",
+  "selector": 4.95,
+  "ai_extract_rules": 4.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/3549",
+  "selector": 6.5,
+  "ai_extract_rules": 6.5
+ },
+ {
+  "url": "https://www.adafruit.com/product/5578",
+  "selector": 1.95,
+  "ai_extract_rules": 1.95
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/173441630",
+  "selector": 660000.0,
+  "ai_extract_rules": 660000.0
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/96561657",
+  "selector": 260000.0,
+  "ai_extract_rules": 260000.0
+ },
+ {
+  "url": "https://www.adafruit.com/product/4651",
+  "selector": 39.95,
+  "ai_extract_rules": 39.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/3892",
+  "selector": 1.95,
+  "ai_extract_rules": 1.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/375",
+  "selector": 3.95,
+  "ai_extract_rules": 3.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/3394",
+  "selector": 1.5,
+  "ai_extract_rules": 1.5
+ },
+ {
+  "url": "https://www.rightmove.co.uk/properties/94550613",
+  "selector": 290000.0,
+  "ai_extract_rules": 290000.0
+ },
+ {
+  "url": "https://www.adafruit.com/product/123",
+  "selector": 5.95,
+  "ai_extract_rules": 5.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/4184",
+  "selector": 9.95,
+  "ai_extract_rules": 9.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/598",
+  "selector": 2.95,
+  "ai_extract_rules": 2.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/1803",
+  "selector": 1.5,
+  "ai_extract_rules": 1.5
+ },
+ {
+  "url": "https://www.adafruit.com/product/1824",
+  "selector": 8.5,
+  "ai_extract_rules": 8.5
+ },
+ {
+  "url": "https://www.adafruit.com/product/5270",
+  "selector": 2.5,
+  "ai_extract_rules": 2.5
+ },
+ {
+  "url": "https://www.adafruit.com/product/2414",
+  "selector": 7.95,
+  "ai_extract_rules": 7.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/5852",
+  "selector": 34.95,
+  "ai_extract_rules": 34.95
+ },
+ {
+  "url": "https://www.adafruit.com/product/4944",
+  "selector": 1.75,
+  "ai_extract_rules": 1.75
+ },
+ {
+  "url": "https://www.adafruit.com/product/165",
+  "selector": 2.75,
+  "ai_extract_rules": 2.75
+ },
+ {
+  "url": "https://www.adafruit.com/product/782",
+  "selector": 24.95,
+  "ai_extract_rules": 24.95
+ }
+]

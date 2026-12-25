@@ -1,0 +1,147 @@
+[
+ {
+  "site": "newegg",
+  "field": "title",
+  "path_end": ".SNS.ProductTitle",
+  "later_pages": 56,
+  "right": 52,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "newegg",
+  "field": "price",
+  "path_end": ".ItemDetail.FinalPrice",
+  "later_pages": 50,
+  "right": 45,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "newegg",
+  "field": "item_number",
+  "path": null
+ },
+ {
+  "site": "newegg",
+  "field": "brand",
+  "path": null
+ },
+ {
+  "site": "ikea",
+  "field": "price",
+  "path_end": ".price[0]",
+  "later_pages": 62,
+  "right": 61,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "ikea",
+  "field": "rating",
+  "path": null
+ },
+ {
+  "site": "ikea",
+  "field": "review_count",
+  "path": null
+ },
+ {
+  "site": "ikea",
+  "field": "article_number",
+  "path_end": ".product_ids[0]",
+  "later_pages": 62,
+  "right": 62,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "rightmove",
+  "field": "address",
+  "path_end": ".propertyData.address.displayAddress",
+  "later_pages": 64,
+  "right": 64,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "rightmove",
+  "field": "price",
+  "path_end": ".propertyData.prices.primaryPrice",
+  "later_pages": 61,
+  "right": 61,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "rightmove",
+  "field": "bedrooms",
+  "path_end": ".propertyData.bedrooms",
+  "later_pages": 53,
+  "right": 53,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "rightmove",
+  "field": "property_type",
+  "path_end": ".propertyData.propertySubType",
+  "later_pages": 64,
+  "right": 64,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "rightmove",
+  "field": "agent",
+  "path_end": ".propertyData.customer.branchName",
+  "later_pages": 64,
+  "right": 64,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "greenhouse",
+  "field": "title",
+  "path_end": "aderData.routes/$url_token_.jobs_.$job_post_id.jobPost.title",
+  "later_pages": 55,
+  "right": 55,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "greenhouse",
+  "field": "location",
+  "path_end": "tes/$url_token_.jobs_.$job_post_id.jobPost.job_post_location",
+  "later_pages": 55,
+  "right": 55,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "greenhouse",
+  "field": "salary_min",
+  "path": null
+ },
+ {
+  "site": "greenhouse",
+  "field": "salary_max",
+  "path_end": "tes/$url_token_.jobs_.$job_post_id.jobPost.pay_ranges[0].max",
+  "later_pages": 31,
+  "right": 29,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "bbc",
+  "field": "headline",
+  "path_end": ".pageData.pageProps.page_title",
+  "later_pages": 59,
+  "right": 59,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "bbc",
+  "field": "published",
+  "path_end": ".pageData.pageProps.date_modified",
+  "later_pages": 59,
+  "right": 32,
+  "last_right_page": "20261222"
+ },
+ {
+  "site": "bbc",
+  "field": "authors",
+  "path_end": ".props.pageProps.metadata.contributor",
+  "later_pages": 58,
+  "right": 56,
+  "last_right_page": "20261222"
+ }
+]

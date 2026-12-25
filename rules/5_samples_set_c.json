@@ -1,0 +1,147 @@
+{
+ "newegg": {
+  "title": {
+   "selector": "#newProductPageContent h1.product-title",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": ".product-buy-box #product-content",
+   "output": "text",
+   "transform": "number"
+  },
+  "list_price": {
+   "selector": ".product-buy-box .product-price--x .price-was-data",
+   "output": "text",
+   "transform": "number"
+  },
+  "rating": {
+   "selector": ".product-wrap .product-reviews .product-rating > .rating[title*=' out of 5']",
+   "output": "@title",
+   "transform": "number"
+  },
+  "review_count": {
+   "selector": "//div[@id='newProductPageContent']//*[contains(concat(' ', normalize-space(@class), ' '), ' product-rating ')]/span[contains(concat(' ', normalize-space(@class), ' '), ' item-rating-num ')][number(translate(normalize-space(.), '(), ', '')) > 0]",
+   "output": "text",
+   "transform": "number"
+  },
+  "brand": {
+   "selector": "//*[@id='product-details']//table//tr[th[normalize-space(.)='Brand']]/td",
+   "output": "text",
+   "transform": "text"
+  },
+  "item_number": {
+   "selector": "#main-content .breadcrumbs li.is-active h2 > em",
+   "output": "text",
+   "transform": "text"
+  }
+ },
+ "ikea": {
+  "name": {
+   "selector": "main#content h1 .pipcom-price-module__name-decorator",
+   "output": "text",
+   "transform": "text"
+  },
+  "description": {
+   "selector": "main#content h1 .pipcom-price-module__description",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": "main#content .pipf-price-package .pipcom-price-module__primary-currency-price .pipcom-price-module__current-price .pipcom-price__sr-text",
+   "output": "text",
+   "transform": "number"
+  },
+  "rating": {
+   "selector": "main#content .js-ugc-container button.pipf-rating .pipf-rating__sr-only",
+   "output": "text",
+   "transform": "number"
+  },
+  "review_count": {
+   "selector": "main#content .js-ugc-container button.pipf-rating .pipf-rating__label",
+   "output": "text",
+   "transform": "number"
+  },
+  "article_number": {
+   "selector": "#overview .pipf-overview-summary__product-info-container [aria-label^='Article Number:'] .pipf-product-identifier__value",
+   "output": "text",
+   "transform": "text"
+  }
+ },
+ "rightmove": {
+  "address": {
+   "selector": "main h1[itemprop='streetAddress']",
+   "output": "text",
+   "transform": "text"
+  },
+  "price": {
+   "selector": "[data-testid='primaryPrice'] > span:first-child",
+   "output": "text",
+   "transform": "number"
+  },
+  "bedrooms": {
+   "selector": "#info-reel [data-testid='info-reel-BEDROOMS-text']",
+   "output": "text",
+   "transform": "number"
+  },
+  "bathrooms": {
+   "selector": "#info-reel [data-testid='info-reel-BATHROOMS-text']",
+   "output": "text",
+   "transform": "number"
+  },
+  "property_type": {
+   "selector": "#info-reel [data-testid='info-reel-PROPERTY_TYPE-text']",
+   "output": "text",
+   "transform": "text"
+  },
+  "tenure": {
+   "selector": "//*[@id='info-reel']//dt[normalize-space(.)='TENURE']/following-sibling::dd[1]//p[normalize-space(.) != '' and normalize-space(.) != 'Ask agent' and normalize-space(.) != 'Ask developer']",
+   "output": "text",
+   "transform": "text"
+  },
+  "agent": {
+   "selector": "#contact-agent-aside [data-testid='branchName']",
+   "output": "text",
+   "transform": "text"
+  }
+ },
+ "greenhouse": {
+  "title": {
+   "selector": "meta[property='og:title']",
+   "output": "@content",
+   "transform": "text"
+  },
+  "location": {
+   "selector": ".job__header .job__location",
+   "output": "text",
+   "transform": "text"
+  },
+  "salary_min": {
+   "selector": ".job__pay-ranges .pay-range > p > bdi:first-of-type",
+   "output": "text",
+   "transform": "number"
+  },
+  "salary_max": {
+   "selector": ".job__pay-ranges .pay-range > p > bdi:nth-last-of-type(2)",
+   "output": "text",
+   "transform": "number"
+  }
+ },
+ "bbc": {
+  "headline": {
+   "selector": "#bbc-main > article h1",
+   "output": "text",
+   "transform": "text"
+  },
+  "published": {
+   "selector": "head meta[name='cXenseParse:publishtime'][content*='T'][content*=':'][content$='Z']",
+   "output": "@content",
+   "transform": "text"
+  },
+  "authors": {
+   "selector": "#bbc-main > article [data-testid='byline-contributors'] [class*='Byline-styles__AuthorNameStyled']",
+   "output": "text",
+   "transform": "list"
+  }
+ }
+}
