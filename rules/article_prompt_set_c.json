@@ -1,0 +1,127 @@
+{
+ "newegg": {
+  "title": {
+   "selector": "h1.product-title",
+   "output": "text"
+  },
+  "price": {
+   "selector": "#nscclidivider #product-content",
+   "output": "text"
+  },
+  "list_price": {
+   "selector": ".product-price--x .price-was-data",
+   "output": "text"
+  },
+  "rating": {
+   "selector": "#newProductPageContent .product-wrap .product-reviews .product-rating > i.rating",
+   "output": "@title"
+  },
+  "review_count": {
+   "selector": "#newProductPageContent .product-wrap .product-reviews .product-rating > span.item-rating-num",
+   "output": "text"
+  },
+  "brand": {
+   "selector": "//div[@id='product-details']//table[contains(@class,'table-horizontal')]//tr[th[normalize-space()='Brand']]/td",
+   "output": "text",
+   "selector_type": "xpath"
+  },
+  "item_number": {
+   "selector": "#main-content .breadcrumbs li.is-active em",
+   "output": "text"
+  }
+ },
+ "ikea": {
+  "name": {
+   "selector": ".pipcom-price-module__name-decorator",
+   "output": "text"
+  },
+  "description": {
+   "selector": ".pipcom-price-module__description",
+   "output": "text"
+  },
+  "price": {
+   "selector": "//*[contains(concat(' ', normalize-space(@class), ' '), ' pipcom-price__sr-text ')] | //*[contains(concat(' ', normalize-space(@class), ' '), ' pipcom-price-module__addon ') and starts-with(normalize-space(), 'Regular price:')]",
+   "output": "text",
+   "selector_type": "xpath",
+   "type": "list"
+  },
+  "rating": {
+   "selector": ".pipf-highlight-reviews__left-container .pipf-highlight-reviews__card-header-section > .pipf-highlight-reviews__header",
+   "output": "text"
+  },
+  "review_count": {
+   "selector": ".pipf-highlight-reviews__left-container .pipf-highlight-reviews__card-total-reviews .pipf-highlight-reviews__header",
+   "output": "text"
+  },
+  "article_number": {
+   "selector": ".pipf-overview-summary__product-info-container .pipf-product-identifier__value",
+   "output": "text"
+  }
+ },
+ "rightmove": {
+  "address": {
+   "selector": "[itemprop=\"streetAddress\"]",
+   "output": "text"
+  },
+  "price": {
+   "selector": "[data-testid=\"primaryPrice\"] > span:first-child",
+   "output": "text"
+  },
+  "bedrooms": {
+   "selector": "[data-testid=\"info-reel-BEDROOMS-text\"]",
+   "output": "text"
+  },
+  "bathrooms": {
+   "selector": "[data-testid=\"info-reel-BATHROOMS-text\"]",
+   "output": "text"
+  },
+  "property_type": {
+   "selector": "[data-testid=\"info-reel-PROPERTY_TYPE-text\"]",
+   "output": "text"
+  },
+  "tenure": {
+   "selector": "#info-reel [data-testid=\"info-reel-tenure-button\"] p",
+   "output": "text"
+  },
+  "agent": {
+   "selector": "#contact-agent-aside [data-testid=\"branchName\"] a",
+   "output": "text",
+   "type": "list"
+  }
+ },
+ "greenhouse": {
+  "title": {
+   "selector": "main.job-post .job__title h1",
+   "output": "text"
+  },
+  "location": {
+   "selector": "main.job-post .job__location",
+   "output": "text"
+  },
+  "salary_min": {
+   "selector": "//div[contains(@class,'job__pay-ranges')]//div[contains(@class,'pay-range')]//p[contains(@class,'body') and not(contains(@class,'body--medium'))]/bdi[1]",
+   "output": "text",
+   "selector_type": "xpath"
+  },
+  "salary_max": {
+   "selector": "//div[contains(@class,'job__pay-ranges')]//div[contains(@class,'pay-range')]//p[contains(@class,'body') and not(contains(@class,'body--medium'))]/bdi[2]",
+   "output": "text",
+   "selector_type": "xpath"
+  }
+ },
+ "bbc": {
+  "headline": {
+   "selector": "article h1",
+   "output": "text"
+  },
+  "published": {
+   "selector": "meta[name=\"cXenseParse:publishtime\"]",
+   "output": "@content"
+  },
+  "authors": {
+   "selector": "article [data-testid=\"byline-contributors\"] span[class*=\"AuthorNameStyled\"]",
+   "output": "text",
+   "type": "list"
+  }
+ }
+}

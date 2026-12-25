@@ -22,20 +22,30 @@ MAX_RISE = 0.20  # hold the data when a share rises by more than 20 points
 RARELY_EMPTY = 0.02  # a baseline share of 2% or less gets the stricter limit below
 MAX_RISE_RARE = 0.05  # 5 points
 MAX_FAILED = 0.05  # above 5% failed requests, too few pages are left to judge the selectors
+RESULTS = Path("results.jsonl")  # written only when a run passes the check
 PAGES = Path("pages")  # screenshot and HTML of every page where a selector found nothing
 
 
-def scrape(url, **params):
+def scrape(url, retries=3, **params):
     """Send one request through the saved configuration. Return the JSON and the credits charged."""
-    response = client.html_api(url, params={"scraping_config": CONFIG, **params}, retries=3, timeout=150)
+    response = client.html_api(url, params={"scraping_config": CONFIG, **params}, retries=retries, timeout=150)
     response.raise_for_status()
     return response.json(), int(response.headers["Spb-cost"])
 
 
-def number(text):
-    """Return the first number in a text, or None. Spaces go first, because prices arrive as "$ 135 .98"."""
-    match = re.search(r"\d[\d,]*(?:\.\d+)?", re.sub(r"\s", "", str(text or "")))
-    return float(match.group().replace(",", "")) if match else None
+def number(value):
+    """Return the first number, or None. Reads 1,234.56 and 1.234,56."""
+    if isinstance(value, (int, float)):
+        return float(value)
+    match = re.search(r"\d[\d.,]*", re.sub(r"\s", "", str(value or "")))
+    if not match:
+        return None
+    digits = match.group().rstrip(".,")
+    cut = max(digits.rfind("."), digits.rfind(","))
+    # A lone separator before exactly 3 digits marks thousands, as in 1,299 or 1.299.
+    if cut < 0 or (len(digits) - cut == 4 and not {".", ","} <= set(digits)):
+        return float(re.sub(r"[.,]", "", digits))
+    return float(re.sub(r"[.,]", "", digits[:cut]) + "." + digits[cut + 1 :])
 
 
 def save_page(url, response):
@@ -47,13 +57,22 @@ def save_page(url, response):
     (PAGES / f"{name}.html").write_text(response["html"], encoding="utf-8")
 
 
+def read_page(url):
+    """Get the values, the HTML, and a screenshot in 1 request. If that fails, get the values alone."""
+    try:
+        response, credits = scrape(url, retries=1, json_response=True, add_html=True, screenshot=True)
+        return response["body"], response, credits
+    except Exception:
+        page, credits = scrape(url)
+        return page, None, credits
+
+
 def extract(url):
     """Read the page with selectors, and call the AI only for an endurance value written in the text."""
-    response, credits = scrape(url, json_response=True, add_html=True, screenshot=True)
-    page = response["body"]
-    row = {"title": page["title"], "price": number(page["price"])}
+    page, response, credits = read_page(url)
+    row = {"url": url, "title": page["title"], "price": number(page["price"])}
     row |= {"read_mbps": number(page["read_speed"]), "endurance_tb": number(page["endurance"])}
-    if not all(row.values()):
+    if response and not all(row.values()):
         save_page(url, response)
     if not row["title"]:
         return row, credits, "CHECK: no title"
@@ -114,3 +133,5 @@ if __name__ == "__main__":
     risen = risen_shares(results)
     if risen:
         sys.exit("HOLD: " + ", ".join(risen))
+    rows = [json.dumps(row, ensure_ascii=False) for row, _, route in results if route != "failed"]
+    RESULTS.write_text("\n".join(rows) + "\n", encoding="utf-8")

@@ -20,12 +20,26 @@ def read(url, **rules):
     return response.json(), int(response.headers["Spb-cost"])
 
 
+def number(value):
+    """Return the first number, or None. Reads 1,234.56 and 1.234,56."""
+    if isinstance(value, (int, float)):
+        return float(value)
+    match = re.search(r"\d[\d.,]*", re.sub(r"\s", "", str(value or "")))
+    if not match:
+        return None
+    digits = match.group().rstrip(".,")
+    cut = max(digits.rfind("."), digits.rfind(","))
+    # A lone separator before exactly 3 digits marks thousands, as in 1,299 or 1.299.
+    if cut < 0 or (len(digits) - cut == 4 and not {".", ","} <= set(digits)):
+        return float(re.sub(r"[.,]", "", digits))
+    return float(re.sub(r"[.,]", "", digits[:cut]) + "." + digits[cut + 1 :])
+
+
 def clean(field, value):
-    """Make 2 answers comparable. Numbers lose currency signs, and texts lose case and extra spaces."""
-    text = ", ".join(value) if isinstance(value, list) else str("" if value is None else value)
+    """Make 2 answers comparable. Texts lose case and extra spaces."""
     if FIELDS[field]["type"] == "number":
-        match = re.search(r"\d[\d,]*(?:\.\d+)?", re.sub(r"\s", "", text))
-        return float(match.group().replace(",", "")) if match else None
+        return number(value[0] if isinstance(value, list) and value else value)
+    text = ", ".join(map(str, value)) if isinstance(value, list) else str("" if value is None else value)
     return " ".join(text.split()).casefold() or None
 
 

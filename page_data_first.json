@@ -1,8 +1,31 @@
 {
  "weeks": 336,
- "repairs": 1,
- "repair": "Rightmove changed the format of its page data between 2026-04-16 and 2026-05-08",
- "fields": [
+ "orders": {
+  "JSON-LD first, page data second": {
+   "repairs": 2,
+   "what": [
+    "Newegg removed its JSON-LD between 2026-06-14 and 2026-07-15",
+    "Rightmove changed the format of its page data between 2026-04-16 and 2026-05-08"
+   ],
+   "fields": {
+    "JSON-LD": 9,
+    "page data": 10,
+    "selector": 1
+   }
+  },
+  "page data first, JSON-LD second": {
+   "repairs": 1,
+   "what": [
+    "Rightmove changed the format of its page data between 2026-04-16 and 2026-05-08"
+   ],
+   "fields": {
+    "page data": 15,
+    "JSON-LD": 2,
+    "selector": 3
+   }
+  }
+ },
+ "page_data_first_fields": [
   {
    "site": "newegg",
    "field": "title",

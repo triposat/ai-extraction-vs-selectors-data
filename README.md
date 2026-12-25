@@ -11,6 +11,7 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 - gpt-6-luna and gpt-6.2-sol ran at low reasoning effort with the field descriptions in `fields.json`. gpt-6-luna ran twice on each input, and gpt-6.2-sol ran once. The guide uses the first run.
 - gpt-6.2-sol at medium reasoning effort wrote 3 separate rule sets from 1 sample page and 3 from 3 sample pages.
 - gpt-6-luna also wrote 3 rule sets from the same 3 samples, and gpt-6.2-sol wrote 3 from 5 samples. `score.py` scores the 5-sample sets on the same 85 pages, so 2 of their 5 samples per site are included.
+- The `article_prompt` sets come from gpt-6-luna with the exact prompt in the guide. They can be sent to `extract_rules` without changes.
 - For the 41 pages, `ai_extract_rules` used the descriptions in `new_pages_fields.json`. They were rewritten after the first test, before these pages were fetched.
 - The repair test used Wayback Machine copies over 18 months, with up to 3 copies per site and date. Claude Sonnet 5.6 wrote rules from 3 archived pages per site, and the rules ran on every later copy. When a field stopped working for good, the model wrote new rules from the next 3 pages. The test ran 3 times, and each run needed the same number of repairs. `breaks.json` shows the first run.
 - The Adafruit rules were written by Claude Sonnet 5.6 from 3 other product pages. Run `python compare.py` in the `compare` folder to repeat that test. It uses about 140 ScrapingBee credits.
@@ -26,11 +27,13 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 | `results/` | Values returned by each method, with token counts for the LLM runs |
 | `breaks.json` | Weeks followed and repairs for each site, with the dates and fields |
 | `page_data.json` | JSON paths chosen from the 3 oldest archived pages, and how many later pages they read correctly |
-| `page_data_first.json` | The repair test repeated with page data first, JSON-LD second, and selectors for the rest |
+| `page_data_first.json` | The repair test repeated with JSON-LD and page data before selectors, in both orders |
+| `page_data.py` | Reads a Newegg price and rating from the page data with `find_path.py` |
+| `extra_tests.json` | Results of the smaller tests in the guide |
 | `find_path.py` | Finds the JSON paths that hold known values on 3 saved pages |
 | `price_check.json` | 53 current prices read with selectors and with `ai_extract_rules` on new IKEA, Rightmove, and Adafruit pages |
 | `trim.py` | The HTML trimming function from the guide |
-| `pipeline/` | The Newegg pipeline, its extract rules, the audit script, and the 20 product URLs |
+| `pipeline/` | The Newegg pipeline, its extract rules, an older audit script, and the 20 product URLs |
 | `compare/` | The comparison script from the guide, with rules, field descriptions, and URLs for 20 Adafruit product pages |
 
 `trim.py` and `find_path.py` need `lxml`. For `find_path.py`, save 3 pages as HTML and their known values in `answers.json`, for example `{"page1.html": {"price": 135.98}}`. The pipeline and `compare/` need `scrapingbee` 2.2.0 and a ScrapingBee API key in `SCRAPINGBEE_API_KEY`. The pipeline also needs a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
