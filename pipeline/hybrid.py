@@ -21,6 +21,7 @@ BASELINE = Path("baseline.json")  # shares from a first run that you checked you
 MAX_RISE = 0.20  # hold the data when a share rises by more than 20 points
 RARELY_EMPTY = 0.02  # a baseline share of 2% or less gets the stricter limit below
 MAX_RISE_RARE = 0.05  # 5 points
+MAX_FAILED = 0.05  # above 5% failed requests, too few pages are left to judge the selectors
 PAGES = Path("pages")  # screenshot and HTML of every page where a selector found nothing
 
 
@@ -70,11 +71,18 @@ def run(url):
     try:
         return extract(url)
     except Exception as error:
-        return {"url": url, "error": type(error).__name__}, 0, "failed"
+        response = getattr(error, "response", None)
+        reason = type(error).__name__ if response is None else f"HTTP {response.status_code}"
+        return {"url": url, "error": reason}, 0, "failed"
 
 
 def risen_shares(results):
     """Compare empty fields and AI use with the baseline. Return the shares that rose too much."""
+    failed = sum(route == "failed" for _, _, route in results) / len(results)
+    print(f"failed requests: {failed:.0%}")
+    if failed > MAX_FAILED:
+        return ["failed requests"]
+    results = [result for result in results if result[2] != "failed"]
     pages = len(results)
     shares = {
         f"empty {field}": sum(row.get(field) in (None, "") for row, _, _ in results) / pages

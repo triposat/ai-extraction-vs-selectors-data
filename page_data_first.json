@@ -1,0 +1,199 @@
+{
+ "weeks": 336,
+ "repairs": 1,
+ "repair": "Rightmove changed the format of its page data between 2026-04-16 and 2026-05-08",
+ "fields": [
+  {
+   "site": "newegg",
+   "field": "title",
+   "source": "page data",
+   "pages": 59,
+   "right": 59,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "newegg",
+   "field": "price",
+   "source": "page data",
+   "pages": 53,
+   "right": 53,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "ikea",
+   "field": "price",
+   "source": "page data",
+   "pages": 65,
+   "right": 64,
+   "wrong": 1,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "ikea",
+   "field": "article_number",
+   "source": "page data",
+   "pages": 65,
+   "right": 65,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "ikea",
+   "field": "rating",
+   "source": "JSON-LD",
+   "pages": 65,
+   "right": 65,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "ikea",
+   "field": "review_count",
+   "source": "JSON-LD",
+   "pages": 65,
+   "right": 65,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "bbc",
+   "field": "headline",
+   "source": "page data",
+   "pages": 62,
+   "right": 62,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "bbc",
+   "field": "published",
+   "source": "page data",
+   "pages": 62,
+   "right": 62,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "bbc",
+   "field": "authors",
+   "source": "page data",
+   "pages": 61,
+   "right": 61,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "rightmove",
+   "field": "address",
+   "source": "page data",
+   "pages": 67,
+   "right": 67,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "rightmove",
+   "field": "price",
+   "source": "page data",
+   "pages": 64,
+   "right": 64,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "rightmove",
+   "field": "bedrooms",
+   "source": "page data",
+   "pages": 56,
+   "right": 56,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "rightmove",
+   "field": "property_type",
+   "source": "page data",
+   "pages": 67,
+   "right": 67,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "rightmove",
+   "field": "agent",
+   "source": "page data",
+   "pages": 67,
+   "right": 67,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "greenhouse",
+   "field": "title",
+   "source": "page data",
+   "pages": 58,
+   "right": 58,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "greenhouse",
+   "field": "location",
+   "source": "page data",
+   "pages": 58,
+   "right": 58,
+   "wrong": 0,
+   "empty": 0,
+   "stopped_working": false
+  },
+  {
+   "site": "greenhouse",
+   "field": "salary_max",
+   "source": "page data",
+   "pages": 34,
+   "right": 32,
+   "wrong": 0,
+   "empty": 2,
+   "stopped_working": false
+  },
+  {
+   "site": "greenhouse",
+   "field": "salary_min",
+   "source": "selector",
+   "pages": 34,
+   "right": 32,
+   "wrong": 0,
+   "empty": 2,
+   "stopped_working": false
+  },
+  {
+   "site": "newegg",
+   "field": "item_number",
+   "source": "selector",
+   "stopped_working": false
+  },
+  {
+   "site": "newegg",
+   "field": "brand",
+   "source": "selector",
+   "stopped_working": false
+  }
+ ]
+}
