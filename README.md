@@ -27,8 +27,8 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 | `results/` | Values returned by each method, with token counts for the LLM runs |
 | `breaks.json` | Weeks followed and repairs for each site, with the dates and fields |
 | `page_data.json` | JSON paths chosen from the 3 oldest archived pages, and how many later pages they read correctly |
-| `page_data_first.json` | The repair test repeated with JSON-LD and page data before selectors, in both orders |
-| `page_data.py` | Reads a Newegg price and rating from the page data with `find_path.py` |
+| `page_data_first.json` | The repair test repeated with JSON-LD and other embedded JSON before selectors, in both orders |
+| `page_data.py` | Reads a Newegg price and rating from the embedded JSON with `find_path.py` |
 | `extra_tests.json` | Results of the smaller tests in the guide |
 | `find_path.py` | Finds the JSON paths that hold known values on 3 saved pages |
 | `price_check.json` | 53 current prices read with selectors and with `ai_extract_rules` on new IKEA, Rightmove, and Adafruit pages |
