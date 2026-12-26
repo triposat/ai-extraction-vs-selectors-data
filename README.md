@@ -33,9 +33,11 @@ Run `python score.py` to reproduce the accuracy figures. It needs only Python.
 | `find_path.py` | Finds the JSON paths that hold known values on 3 saved pages |
 | `price_check.json` | 53 current prices read with selectors and with `ai_extract_rules` on new IKEA, Rightmove, and Adafruit pages |
 | `trim.py` | The HTML trimming function from the guide |
+| `make_message.py` | Joins 3 saved pages, `answers.json`, and the fields into `message.txt` for an LLM |
+| `compare/ai_many.py` | Reads every URL in `compare/urls.txt` with AI extraction, using `compare/fields.json` |
 | `pipeline/` | The Newegg pipeline, its extract rules, an older audit script, and the 20 product URLs |
 | `compare/` | The comparison script from the guide, with rules, field descriptions, and URLs for 20 Adafruit product pages |
 
-`trim.py` and `find_path.py` need `lxml`. For `find_path.py`, save 3 pages as HTML and their known values in `answers.json`, for example `{"page1.html": {"price": 135.98}}`. The pipeline and `compare/` need `scrapingbee` 2.2.0 and a ScrapingBee API key in `SCRAPINGBEE_API_KEY`. The pipeline also needs a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
+`trim.py`, `make_message.py`, and `find_path.py` need `lxml`. For `find_path.py`, save 3 pages as HTML and their known values in `answers.json`, for example `{"page1.html": {"price": 135.98}}`. Copy `find_path.py`, `trim.py`, and `make_message.py` to an empty folder first, because this one has its own `answers.json`. The pipeline and `compare/` need `scrapingbee` 2.2.0 and a ScrapingBee API key in `SCRAPINGBEE_API_KEY`. The pipeline also needs a saved request named `newegg-ssds`. Create it in the ScrapingBee dashboard with JavaScript rendering on and the rules from `pipeline/extract_rules.json`.
 
 The pages change over time, so new requests can return different values. Page HTML is not included.
